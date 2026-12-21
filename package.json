@@ -27,14 +27,14 @@
     "@prisma/client": "7.10.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.14",
-    "@commitlint/cli": "^21.2.3",
-    "@commitlint/config-conventional": "^21.2.3",
+    "@biomejs/biome": "2.6.11",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "prisma": "7.10.0",
-    "tsx": "4.23.15",
-    "turbo": "^2.11.5",
+    "lint-staged": "^17.7.0",
+    "prisma": "7.10.1",
+    "tsx": "4.23.16",
+    "turbo": "^2.11.17",
     "ultracite": "7.12.2"
   },
   "packageManager": "bun@1.4.2"
