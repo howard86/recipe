@@ -22,8 +22,8 @@
   },
   "devDependencies": {
     "@workspace-template/typescript-config": "*",
-    "prisma": "7.10.0",
-    "tsx": "4.23.15",
-    "typescript": "7.0.2"
+    "prisma": "7.10.1",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2"
   }
 }
